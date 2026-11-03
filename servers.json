@@ -166,7 +166,7 @@
 	{
     "id": 7,
     "name": "Атмосфера PVE-Namalsk",
-    "ip_address": "185.189.255.179",
+    "ip_address": "185.189.255.226",
     "port": "2402",
     "queryport": "2405",
     "mods": [
