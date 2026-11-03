@@ -104,7 +104,7 @@
     "description": "pve-3"
   },
 	{
-    "id": 4,
+    "id": 5,
     "name": "Атмосфера PVE-Livonia",
     "ip_address": "185.189.255.179",
     "port": "2302",
@@ -133,7 +133,7 @@
     "description": "pve-livonia"
   },
 	{
-    "id": 5,
+    "id": 6,
     "name": "Атмосфера PVE-Chiemsee",
     "ip_address": "185.189.255.28",
     "port": "2302",
@@ -164,7 +164,7 @@
     "description": "pve-chiemsee"
   },
 	{
-    "id": 6,
+    "id": 7,
     "name": "Атмосфера PVE-Namalsk",
     "ip_address": "185.189.255.179",
     "port": "2402",
