@@ -1,23 +1,6 @@
 [
-  {
-    "id": 1,
-    "name": "Атмосфера PVE-Badlands",
-    "ip_address": "185.189.255.36",
-    "port": "2302",
-    "queryport": "2305",
-    "mods": [
-		"1559212036",
-		"1646187754",
-		"3401111593",
-		"3407301140",
-		"3820223003",
-		"1828439124",
-		"1623711988"
-    ],
-    "description": "Badlands"
-  },
 	{
-    "id": 2,
+    "id": 1,
     "name": "Атмосфера PVE-1",
     "ip_address": "185.189.255.70",
     "port": "2302",
@@ -47,7 +30,7 @@
     "description": "pve-1"
   },
 	{
-    "id": 3,
+    "id": 2,
     "name": "Атмосфера PVE-2",
     "ip_address": "185.207.214.65",
     "port": "2302",
@@ -77,7 +60,7 @@
     "description": "pve-2"
   },
 	{
-    "id": 4,
+    "id": 3,
     "name": "Атмосфера PVE-3",
     "ip_address": "185.207.214.213",
     "port": "2402",
@@ -107,7 +90,7 @@
     "description": "pve-3"
   },
 	{
-    "id": 5,
+    "id": 4,
     "name": "Атмосфера PVE-Livonia",
     "ip_address": "185.189.255.179",
     "port": "2302",
@@ -137,7 +120,7 @@
     "description": "pve-livonia"
   },
 	{
-    "id": 6,
+    "id": 5,
     "name": "Атмосфера PVE-Chiemsee",
     "ip_address": "185.189.255.28",
     "port": "2302",
@@ -169,7 +152,7 @@
     "description": "pve-chiemsee"
   },
 	{
-    "id": 7,
+    "id": 6,
     "name": "Атмосфера PVE-Namalsk",
     "ip_address": "185.189.255.226",
     "port": "2402",
